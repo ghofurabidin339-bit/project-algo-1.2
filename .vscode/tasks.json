@@ -1,0 +1,34 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build Kasir THE BONE",
+      "type": "shell",
+      "command": "g++",
+      "args": [
+        "-I.",
+        "-IAdmin",
+        "-IMeja",
+        "-IMenu",
+        "-IPelanggan",
+        "-IPesanan",
+        "-IStruk",
+        "-ITransaksi",
+        "main.cpp",
+        "Admin/Admin.cpp",
+        "Meja/Meja.cpp",
+        "Menu/Menu.cpp",
+        "Pelanggan/Pelanggan.cpp",
+        "Pesanan/Pesanan.cpp",
+        "Struk/Struk.cpp",
+        "Transaksi/Transaksi.cpp",
+        "-o",
+        "kasir.exe"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    }
+  ]
+}

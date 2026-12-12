@@ -1,0 +1,5 @@
+1|Nasi Goreng|18000|20|Makanan
+2|Mie Ayam|15000|20|Makanan
+3|Ayam Geprek|20000|20|Makanan
+4|Es Teh Manis|5000|20|Minuman
+5|Jus Jeruk|10000|20|Minuman
